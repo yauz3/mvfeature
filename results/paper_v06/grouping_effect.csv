@@ -1,0 +1,46 @@
+learner,variant,method_id,n,mean_score,wins_vs_tuned,mean_gain_vs_tuned
+cat,"tuned single model, all features",full_tuned@cat,14,0.5267893353197985,–,
+cat,"single model, all features",full@cat,14,0.5282677258369936,10/14,0.0014783905171948883
+cat,"single model, relevance-selected pool",pool_auto@cat,14,0.5260424676470005,2/14,-0.0007468676727981448
+cat,domain views (naive mean),family_views@cat[mean],14,0.5283149563209029,10/14,0.0015256210011043078
+cat,domain views (+anchors),family_views_anchor@cat[mean],14,0.5346149533590198,12/14,0.00782561803922119
+cat,matched random views (naive mean),family_views_shuffled@cat[mean],14,0.5205000629984927,8/14,-0.006289272321305885
+cat,matched random views (+anchors),family_views_shuffled_anchor@cat[mean],14,0.5273014004968634,8/14,0.0005120651770647142
+cat,SPFP (literature FSP),spfp@cat[mean],14,0.5153550157810894,2/14,-0.01143431953870915
+cat,round-robin FSP (+anchors),rr_views_anchor@cat[mean],14,0.5296016758099648,10/14,0.0028123404901662175
+et,"tuned single model, all features",full_tuned@et,14,0.5248520851994255,–,
+et,"single model, all features",full@et,14,0.5077312236760142,7/14,-0.017120861523411218
+et,"single model, relevance-selected pool",pool_auto@et,14,0.5123326711681246,2/14,-0.01251941403130075
+et,domain views (naive mean),family_views@et[mean],14,0.5073776703540994,8/14,-0.01747441484532609
+et,domain views (+anchors),family_views_anchor@et[mean],14,0.5097608413260217,9/14,-0.015091243873403774
+et,matched random views (naive mean),family_views_shuffled@et[mean],14,0.49681552603791873,5/14,-0.02803655916150673
+et,matched random views (+anchors),family_views_shuffled_anchor@et[mean],14,0.5007774032785384,7/14,-0.024074681920887166
+et,SPFP (literature FSP),spfp@et[mean],14,0.4943318331350496,0/14,-0.030520252064375912
+et,round-robin FSP (+anchors),rr_views_anchor@et[mean],14,0.504490026157742,3/14,-0.020362059041683558
+lgbm,"tuned single model, all features",full_tuned@lgbm,14,0.5176961570222766,–,
+lgbm,"single model, all features",full@lgbm,14,0.5150321182958966,4/14,-0.002664038726379924
+lgbm,"single model, relevance-selected pool",pool_auto@lgbm,14,0.5099953131018059,2/14,-0.007700843920470728
+lgbm,domain views (naive mean),family_views@lgbm[mean],14,0.5204705613797597,10/14,0.0027744043574830434
+lgbm,domain views (+anchors),family_views_anchor@lgbm[mean],14,0.5291955152850953,13/14,0.011499358262818782
+lgbm,matched random views (naive mean),family_views_shuffled@lgbm[mean],14,0.5142238295716459,9/14,-0.00347232745063055
+lgbm,matched random views (+anchors),family_views_shuffled_anchor@lgbm[mean],14,0.520950517815553,10/14,0.003254360793276575
+lgbm,SPFP (literature FSP),spfp@lgbm[mean],14,0.5003721169419885,6/14,-0.01732404008028791
+lgbm,round-robin FSP (+anchors),rr_views_anchor@lgbm[mean],14,0.5236045706524329,12/14,0.005908413630156399
+rf,"tuned single model, all features",full_tuned@rf,14,0.5123151729772708,–,
+rf,"single model, all features",full@rf,14,0.5062153581446556,8/14,-0.006099814832615168
+rf,"single model, relevance-selected pool",pool_auto@rf,14,0.5102316219191857,3/14,-0.0020835510580849664
+rf,domain views (naive mean),family_views@rf[mean],14,0.5157344034801624,12/14,0.0034192305028917175
+rf,domain views (+anchors),family_views_anchor@rf[mean],14,0.5167835315898005,12/14,0.004468358612529826
+rf,matched random views (naive mean),family_views_shuffled@rf[mean],14,0.5005884559926524,8/14,-0.011726716984618258
+rf,matched random views (+anchors),family_views_shuffled_anchor@rf[mean],14,0.5031283836146327,7/14,-0.009186789362638021
+rf,SPFP (literature FSP),spfp@rf[mean],14,0.5038476462397012,1/14,-0.008467526737569491
+rf,round-robin FSP (+anchors),rr_views_anchor@rf[mean],14,0.5089154824682607,6/14,-0.00339969050901
+xgb,"tuned single model, all features",full_tuned@xgb,14,0.5040522654292634,–,
+xgb,"single model, all features",full@xgb,14,0.503526483923623,5/14,-0.0005257815056405284
+xgb,"single model, relevance-selected pool",pool_auto@xgb,14,0.49249750049516994,1/14,-0.01155476493409345
+xgb,domain views (naive mean),family_views@xgb[mean],14,0.5139200471561494,11/14,0.009867781726885927
+xgb,domain views (+anchors),family_views_anchor@xgb[mean],14,0.523260152907995,12/14,0.019207887478731454
+xgb,matched random views (naive mean),family_views_shuffled@xgb[mean],14,0.5090637291248651,9/14,0.005011463695601743
+xgb,matched random views (+anchors),family_views_shuffled_anchor@xgb[mean],14,0.5162528773222342,12/14,0.012200611892970701
+xgb,SPFP (literature FSP),spfp@xgb[mean],14,0.49322176768281506,5/14,-0.010830497746448495
+xgb,round-robin FSP (+anchors),rr_views_anchor@xgb[mean],14,0.5152876757670355,12/14,0.011235410337772004

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvfeature"
+version = "0.5.0"
+description = "Domain-structured multi-view learning for tabular data: one model per feature family + anchor models, with matched-random controls and a reproducible benchmark"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Sadettin Yavuz Ugurlu" }]
+license = { text = "MIT" }
+keywords = ["multi-view learning", "feature groups", "ensemble", "cheminformatics", "bioinformatics", "scikit-learn"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "pandas>=1.5",
+    "scikit-learn>=1.3",
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+benchmarks = ["rdkit", "biopython>=1.80"]
+boost = ["xgboost", "lightgbm", "catboost"]
+test = ["pytest"]
+all = ["rdkit", "biopython>=1.80", "xgboost", "lightgbm", "catboost", "pytest"]
+
+[project.urls]
+Homepage = "https://github.com/yauz3/mvfeature"
+
+[project.scripts]
+mvfeature-benchmark = "mvfeature.benchmarks.run:main"
+
+[tool.setuptools.packages.find]
+include = ["mvfeature*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning", "ignore::FutureWarning"]

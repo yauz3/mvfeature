@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# benchmark outputs and downloaded data (large)
+results_*/
+r5_*/
+r6*_*/
+**/predictions/
+*.npz
+*.zip
+*.rar
+*.tar.gz
+log*.txt
+*.log
+.cache/

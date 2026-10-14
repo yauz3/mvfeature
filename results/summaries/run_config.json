@@ -1,0 +1,106 @@
+{
+  "mvfeature_version": "0.4.2",
+  "datasets": [
+    "allosite",
+    "atp_site",
+    "bace_ext",
+    "bbbp",
+    "brca",
+    "ca_site",
+    "clintox",
+    "dna_site",
+    "hem_site",
+    "mfeat",
+    "rna_site",
+    "rosmap",
+    "sider_hepato",
+    "tox21_srmmp",
+    "zn_site"
+  ],
+  "methods": [
+    "full",
+    "full_tuned",
+    "pool_auto",
+    "family_views",
+    "family_views_anchor",
+    "family_views_shuffled_anchor",
+    "rg_balanced_anchor",
+    "rg_consensus_anchor",
+    "rg_consensus_shuffled_anchor",
+    "fpocket19",
+    "mef_views"
+  ],
+  "estimators": [
+    "cat",
+    "et",
+    "lgbm",
+    "rf",
+    "xgb"
+  ],
+  "boost": [
+    "xgb",
+    "lgbm",
+    "cat"
+  ],
+  "repeats": 5,
+  "base_seed": 42,
+  "tree_budget": 500,
+  "inner_cv": 3,
+  "n_jobs": 4,
+  "python": "3.13.11",
+  "platform": "Linux-6.8.0-146-generic-x86_64-with-glibc2.39",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "sklearn": "1.9.1",
+  "networkx": "3.7",
+  "scipy": "1.18.1",
+  "wall_seconds": 20394.2,
+  "resumed": false,
+  "total_fit_seconds": 25199.9,
+  "dataset_kwargs": {
+    "allosite": {
+      "tests": [
+        "test1",
+        "test2",
+        "test3"
+      ]
+    },
+    "atp_site": {
+      "max_train_groups": 100
+    },
+    "dna_site": {
+      "max_train_groups": 100
+    },
+    "rna_site": {
+      "max_train_groups": 100
+    },
+    "zn_site": {
+      "max_train_groups": 100
+    },
+    "ca_site": {
+      "max_train_groups": 100
+    },
+    "mg_site": {
+      "max_train_groups": 100
+    },
+    "hem_site": {
+      "max_train_groups": 100
+    },
+    "pep_site": {
+      "max_train_groups": 100
+    }
+  },
+  "n_bootstrap": 1000,
+  "merged_from": [
+    "r5_hetero",
+    "r5_seq",
+    "r5_mol",
+    "r5_bbbp",
+    "r6b_hetero",
+    "r6b_seq",
+    "r6b_mol",
+    "r6r_hetero",
+    "r6r_seq",
+    "r6r_mol"
+  ]
+}
